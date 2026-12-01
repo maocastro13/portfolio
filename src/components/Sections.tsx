@@ -73,18 +73,24 @@ export function Work() {
           <p className="eyebrow">{t(ui.work.eyebrow)}</p>
           <h2 className="h2">{t(ui.work.title)}</h2>
         </div>
-        <ul className="mt-12 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+        <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {projects.map((p) => (
             <li key={p.name} data-reveal className="card flex flex-col overflow-hidden">
-              <img
-                src={p.image}
-                alt=""
-                width={315}
-                height={250}
-                loading="lazy"
-                decoding="async"
-                className="aspect-[315/250] w-full object-cover"
-              />
+              {p.image ? (
+                <img
+                  src={p.image}
+                  alt=""
+                  width={315}
+                  height={250}
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-[315/250] w-full object-cover"
+                />
+              ) : (
+                <div aria-hidden className="hero-glow flex aspect-[315/250] w-full items-center justify-center bg-raised p-6 text-center">
+                  <span className="font-display text-2xl font-bold leading-tight text-gradient">{p.name.split(':')[0]}</span>
+                </div>
+              )}
               <div className="flex flex-1 flex-col p-5">
                 <h3 className="font-display text-lg font-semibold leading-snug">{p.name}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-mute">{t(p.description)}</p>
@@ -101,6 +107,15 @@ export function Work() {
                       <PlayIcon width={14} height={14} /> {t(ui.work.play)}
                       <span className="sr-only"> — {p.name}</span>
                     </a>
+                  )}
+                  {(['appStore', 'googlePlay'] as const).map(
+                    (k) =>
+                      p[k] && (
+                        <a key={k} href={p[k]} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-accent hover:text-white">
+                          <PlayIcon width={14} height={14} /> {t(ui.work[k])}
+                          <span className="sr-only"> — {p.name}</span>
+                        </a>
+                      ),
                   )}
                   {p.github && (
                     <a href={p.github} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-mute hover:text-ink">
@@ -130,14 +145,20 @@ export function Experience() {
         <ol className="relative mt-12 space-y-10 before:absolute before:bottom-2 before:left-6 before:top-2 before:w-px before:bg-line">
           {experience.map((job) => (
             <li key={job.company + job.date.en} data-reveal className="relative grid gap-x-8 gap-y-3 pl-16 lg:grid-cols-[17rem_1fr]">
-              <img
-                src={job.logo}
-                alt=""
-                width={48}
-                height={48}
-                loading="lazy"
-                className="absolute left-0 top-0 h-12 w-12 rounded-full border border-line bg-raised object-contain"
-              />
+              {job.logo ? (
+                <img
+                  src={job.logo}
+                  alt=""
+                  width={48}
+                  height={48}
+                  loading="lazy"
+                  className="absolute left-0 top-0 h-12 w-12 rounded-full border border-line bg-raised object-contain"
+                />
+              ) : (
+                <span aria-hidden className="absolute left-0 top-0 flex h-12 w-12 items-center justify-center rounded-full border border-line bg-raised font-display text-sm font-bold text-accent">
+                  {job.company.split(' ').slice(0, 2).map((w) => w[0]).join('')}
+                </span>
+              )}
               <div>
                 <h3 className="font-display font-semibold leading-snug">{t(job.title)}</h3>
                 <p className="mt-1 text-sm text-accent">{job.company}</p>

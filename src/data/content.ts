@@ -2,8 +2,7 @@
  * ALL SITE CONTENT LIVES HERE — edit this file to update the portfolio.
  * Every text has an English (`en`) and Spanish (`es`) version.
  *
- * Search for "TODO(mauricio)" to find what still needs your input:
- * the content below reflects your experience up to August 2024.
+ * Search for "TODO(mauricio)" to find what still needs your input.
  */
 import type { L } from '../i18n'
 
@@ -26,27 +25,27 @@ import imgKiddo from '../assets/img/project-dont-stop-kiddo.webp'
 
 export const profile = {
   name: 'Mauricio Castro',
-  // TODO(mauricio): update role/headline if your title changed since 2024.
-  role: { en: 'Game Programmer · Unity Developer', es: 'Game Programmer · Desarrollador Unity' } as L,
+  role: { en: 'Technical Project Manager · C# / Unity Developer', es: 'Technical Project Manager · Desarrollador C# / Unity' } as L,
   headline: {
-    en: ['I build ', 'multiplayer and mobile games', ' that run smoothly and feel great to play.'],
-    es: ['Construyo ', 'juegos multijugador y móviles', ' que corren fluido y se sienten bien al jugar.'],
+    en: ['I lead teams and build ', 'multiplayer games and software', ' from planning to release.'],
+    es: ['Lidero equipos y construyo ', 'juegos multijugador y software', ' de la planeación al lanzamiento.'],
   } as L<[string, string, string]>,
   intro: {
-    en: 'Unity engineer focused on gameplay systems, real-time multiplayer and performance on mobile. I also lead teams and mentor new developers.',
-    es: 'Ingeniero Unity enfocado en sistemas de gameplay, multijugador en tiempo real y rendimiento en móviles. También lidero equipos y soy mentor de nuevos desarrolladores.',
+    en: 'The PM who also codes: 3+ years taking digital products and games from planning to delivery for U.S. clients, with hands-on C#/Unity, real-time multiplayer and cross-platform deployment.',
+    es: 'El PM que también programa: más de 3 años llevando productos digitales y videojuegos de la planeación a la entrega para clientes en EE. UU., con C#/Unity, multijugador en tiempo real y despliegue multiplataforma.',
   } as L,
+  // TODO(mauricio): after 5 Dec 2026, add one line about your C# final project here.
   about: {
     en: [
-      'I am a game programmer with a strong software engineering base and a deep understanding of the Unity engine. I have taken games from prototype to release, implemented real-time multiplayer with Photon Fusion, and tuned Android builds to perform across a wide range of devices.',
-      'Beyond code, I have led multidisciplinary teams of up to 15 people, run QA and delivery, and volunteered 200+ hours mentoring junior Unity developers.',
+      'I am a technical Project Manager and C#/Unity developer. I turn English-language business needs into technical specifications a Spanish-speaking team can execute without rework, and I still write the code: multiplayer with Photon Fusion 1 & 2, Unity Netcode with Unity Cloud and the Steamworks API, shipped to Android, iOS, PC and WebGL.',
+      'I have led multidisciplinary teams of up to 15 people, co-founded Immersive Level, where we shipped Vortex Athena to the App Store and Google Play, directed QA in production, and volunteered 200+ hours mentoring junior Unity developers.',
     ],
     es: [
-      'Soy programador de videojuegos con una base sólida en ingeniería de software y un conocimiento profundo del motor Unity. He llevado juegos del prototipo al lanzamiento, implementado multijugador en tiempo real con Photon Fusion y optimizado builds de Android para una amplia gama de dispositivos.',
-      'Más allá del código, he liderado equipos multidisciplinarios de hasta 15 personas, gestionado QA y entregas, y dedicado más de 200 horas como mentor voluntario de desarrolladores Unity junior.',
+      'Soy Project Manager técnico y desarrollador C#/Unity. Traduzco necesidades de negocio en inglés a especificaciones técnicas que un equipo en español ejecuta sin reprocesos, y sigo programando: multijugador con Photon Fusion 1 y 2, Unity Netcode con Unity Cloud y Steamworks API, publicado en Android, iOS, PC y WebGL.',
+      'He liderado equipos multidisciplinarios de hasta 15 personas, cofundé Immersive Level, donde lanzamos Vortex Athena en App Store y Google Play, dirigí QA en producción y dediqué más de 200 horas como mentor voluntario de desarrolladores Unity junior.',
     ],
   } as L<string[]>,
-  // TODO(mauricio): replace public/cv/Mauricio_Castro_CV.pdf with your current CV (same file name).
+  // TODO(mauricio): replace public/cv/Mauricio_Castro_CV.pdf with your updated CV (same file name).
   cv: 'cv/Mauricio_Castro_CV.pdf',
   links: {
     linkedin: 'https://www.linkedin.com/in/maocastro13/',
@@ -54,66 +53,66 @@ export const profile = {
   },
 }
 
-// TODO(mauricio): refresh these numbers.
 export const stats: { value: string; label: L }[] = [
-  { value: '900+', label: { en: 'players tried our demo at SOFA 2023', es: 'jugadores probaron nuestro demo en SOFA 2023' } },
-  { value: '200+', label: { en: 'hours mentoring Unity developers', es: 'horas de mentoría a desarrolladores Unity' } },
+  { value: '1,000+', label: { en: 'players tried Vortex Athena at SOFA 2025', es: 'jugadores probaron Vortex Athena en SOFA 2025' } },
   { value: '15', label: { en: 'people in the largest team I led', es: 'personas en el equipo más grande que lideré' } },
-  { value: '2nd', label: { en: 'place of 20 teams, Game Jam UniSabana', es: 'puesto entre 20 equipos, Game Jam UniSabana' } },
+  { value: '3', label: { en: 'multiplayer stacks shipped (Photon Fusion, Netcode, Steamworks)', es: 'stacks multijugador implementados (Photon Fusion, Netcode, Steamworks)' } },
+  { value: '200+', label: { en: 'hours mentoring Unity developers', es: 'horas de mentoría a desarrolladores Unity' } },
 ]
 
 export const specialties: { title: L; text: L }[] = [
   {
-    title: { en: 'Gameplay programming', es: 'Programación de gameplay' },
+    title: { en: 'Technical project management', es: 'Gestión técnica de proyectos' },
     text: {
-      en: 'Character controllers, state machines, IK, animation systems and procedural generation.',
-      es: 'Controladores de personaje, máquinas de estados, IK, sistemas de animación y generación procedural.',
+      en: 'Scrum/Jira delivery, written requirements with client sign-off and daily English communication with U.S. clients.',
+      es: 'Entrega con Scrum/Jira, requerimientos escritos con aprobación del cliente y comunicación diaria en inglés con clientes de EE. UU.',
     },
   },
   {
     title: { en: 'Real-time multiplayer', es: 'Multijugador en tiempo real' },
     text: {
-      en: 'Networked gameplay with Photon Fusion 1 & 2 for mobile titles.',
-      es: 'Gameplay en red con Photon Fusion 1 y 2 para títulos móviles.',
+      en: 'Photon Fusion 1 & 2 on mobile, Unity Netcode with Unity Cloud, and Steamworks matchmaking and lobbies on PC.',
+      es: 'Photon Fusion 1 y 2 en móvil, Unity Netcode con Unity Cloud, y matchmaking y lobbies con Steamworks en PC.',
     },
   },
   {
-    title: { en: 'Mobile optimisation', es: 'Optimización móvil' },
+    title: { en: 'Cross-platform deployment', es: 'Despliegue multiplataforma' },
     text: {
-      en: 'Android performance tuning, build pipelines, ads monetisation and analytics.',
-      es: 'Ajuste de rendimiento en Android, pipelines de build, monetización con anuncios y analítica.',
+      en: 'Android/iOS performance, App Store and Google Play releases, ads, analytics and CI/CD pipelines.',
+      es: 'Rendimiento en Android/iOS, publicación en App Store y Google Play, anuncios, analítica y pipelines CI/CD.',
     },
   },
   {
-    title: { en: 'Team leadership', es: 'Liderazgo de equipos' },
+    title: { en: 'Gameplay & QA', es: 'Gameplay y QA' },
     text: {
-      en: 'Agile delivery, QA processes and mentoring across multidisciplinary teams.',
-      es: 'Entrega ágil, procesos de QA y mentoría en equipos multidisciplinarios.',
+      en: 'Character controllers, state machines, IK and animation systems, plus QA driven by player feedback and data.',
+      es: 'Controladores de personaje, máquinas de estados, IK y animación, con QA basado en feedback de jugadores y datos.',
     },
   },
 ]
 
-// TODO(mauricio): add the tools you have picked up since 2024.
 export const skills: { group: L; items: string[] }[] = [
+  { group: { en: 'Engine & gameplay', es: 'Motor y gameplay' }, items: ['Unity', 'C#', 'Unreal Engine 5.3', 'Wwise', 'Shaders', 'Inverse Kinematics', 'FSM'] },
   {
-    group: { en: 'Engine & gameplay', es: 'Motor y gameplay' },
-    items: ['Unity', 'C#', 'Photon Fusion', 'Wwise', 'Shaders', 'Inverse Kinematics', 'VR / AR'],
+    group: { en: 'Multiplayer & backend', es: 'Multijugador y backend' },
+    items: ['Photon Fusion 1 & 2', 'Unity Netcode', 'Unity Cloud', 'Steamworks API', 'Firebase', 'AWS', 'Azure'],
   },
   {
-    group: { en: 'Mobile & live ops', es: 'Móvil y live ops' },
-    items: ['Android', 'Unity Ads', 'AdMob', 'Unity Analytics', 'WebGL'],
+    group: { en: 'Platforms', es: 'Plataformas' },
+    items: ['Android', 'iOS', 'PC', 'WebGL', 'App Store', 'Google Play', 'Unity Ads', 'AdMob', 'Unity Analytics'],
   },
-  { group: { en: 'Languages', es: 'Lenguajes' }, items: ['C#', 'C', 'Java', 'Python', 'Bash'] },
+  { group: { en: 'Languages', es: 'Lenguajes' }, items: ['C#', 'Java', 'Kotlin', 'Python', 'JavaScript', 'C++'] },
   {
-    group: { en: 'Practices & tools', es: 'Prácticas y herramientas' },
-    items: ['SOLID', 'OOP', 'Agile / Scrum', 'Git', 'Jira', 'Trello'],
+    group: { en: 'Management & practices', es: 'Gestión y prácticas' },
+    items: ['Scrum (SFC™)', 'Kanban', 'Jira', 'Confluence', 'SOLID', 'OOP', 'TDD', 'CI/CD', 'Git', 'Plastic SCM'],
   },
 ]
 
-export type Job = { title: L; company: string; logo: string; date: L; points: L<string[]> }
+/** `logo` is optional: without one, the company initials are shown. */
+export type Job = { title: L; company: string; logo?: string; date: L; points: L<string[]> }
 
 /*
- * TODO(mauricio): add your roles after August 2024 at the top of this list. Template:
+ * To add a role, copy this template to the top of the list:
  *
  * {
  *   title: { en: 'Role', es: 'Cargo' },
@@ -128,22 +127,59 @@ export type Job = { title: L; company: string; logo: string; date: L; points: L<
  */
 export const experience: Job[] = [
   {
-    title: { en: 'Game Developer', es: 'Desarrollador de Videojuegos' },
-    company: 'Teriun Games',
-    logo: coTeriun,
-    // TODO(mauricio): confirm whether this role is still current.
+    title: { en: 'Project Manager & Unity Developer', es: 'Project Manager y Desarrollador Unity' },
+    company: 'Beyond Reality Studios',
+    // TODO(mauricio): add src/assets/img/co-beyond.webp (~112px), import it above and set `logo: coBeyond`.
+    date: { en: 'Feb 2025 — Sep 2026', es: 'Feb 2025 — Sep 2026' },
+    points: {
+      en: [
+        'Led end-to-end delivery of the multiplayer PC title “Galactic Realms: Quest for the Forgotten” with a 13-person team, owning sprint planning, backlog and releases in Scrum/Jira.',
+        'Daily English-language point of contact for a non-technical U.S. creative client; introduced written requirements with client sign-off and area leads, eliminating rework from correction cycles.',
+        'Implemented the client-server architecture with Unity Netcode and Unity Cloud, with matchmaking and lobbies through the Steamworks API.',
+        'Managed 2 Roblox game projects (3-month cycles) and 3 graphic design projects (1–3 months), all delivered on schedule.',
+      ],
+      es: [
+        'Lideré de punta a punta el título multijugador para PC “Galactic Realms: Quest for the Forgotten” con un equipo de 13 personas: planeación de sprints, backlog y entregas en Scrum/Jira.',
+        'Fui el contacto diario en inglés con un cliente creativo no técnico en EE. UU.; introduje requerimientos escritos con aprobación del cliente y líderes por área, eliminando reprocesos por correcciones.',
+        'Implementé la arquitectura cliente-servidor con Unity Netcode y Unity Cloud, con matchmaking y lobbies mediante Steamworks API.',
+        'Gestioné 2 proyectos de videojuegos en Roblox (ciclos de 3 meses) y 3 de diseño gráfico (1–3 meses), todos entregados a tiempo.',
+      ],
+    },
+  },
+  {
+    title: { en: 'Co-Founder & Project Lead Developer', es: 'Cofundador y Project Lead Developer' },
+    company: 'Immersive Level',
+    logo: coImmersive,
     date: { en: 'Jan 2024 — Present', es: 'Ene 2024 — Actualidad' },
     points: {
       en: [
+        'Led a 7-person team to ship “Vortex Athena” (Unity, local multiplayer; online planned) to the App Store and Google Play: vertical slice started Feb 2025, launched Oct 2025.',
+        'Showcased it at SOFA 2025 on a custom arcade table with physical buttons to 1,000+ players.',
+        '100+ downloads since launch.',
+      ],
+      es: [
+        'Lideré un equipo de 7 personas que lanzó “Vortex Athena” (Unity, multijugador local; online previsto) en App Store y Google Play: vertical slice desde feb 2025, lanzamiento en oct 2025.',
+        'Lo presentamos en SOFA 2025 en una mesa arcade propia con botones físicos ante más de 1.000 jugadores.',
+        'Más de 100 descargas desde el lanzamiento.',
+      ],
+    },
+  },
+  {
+    title: { en: 'Game Programmer / Unity Engineer & QA', es: 'Game Programmer / Unity Engineer y QA' },
+    company: 'Teriun Games',
+    logo: coTeriun,
+    date: { en: 'Jan 2024 — Jan 2025', es: 'Ene 2024 — Ene 2025' },
+    points: {
+      en: [
         'Led full-cycle development of the hyper-casual game “Monster Runner”, from prototype to final version.',
-        'Implemented real-time multiplayer with Photon Fusion in “Dragoids Arena” and “Dashmellow 3D”.',
-        'Optimised Android builds for a wide range of devices and integrated monetisation and analytics (Unity Ads, AdMob, Unity Analytics).',
+        'Implemented real-time multiplayer with Photon Fusion 1 & 2 in “Dragoids Arena” and “Dashmellow 3D”: state synchronization, lag compensation, movement prediction and matchmaking.',
+        'Optimised Android/iOS builds and performance, integrated Unity Ads, AdMob, Unity Analytics and CI/CD pipelines, publishing to the App Store and Google Play.',
         'Ran QA, shipping 10+ major improvements driven by player feedback and data.',
       ],
       es: [
         'Lideré el desarrollo completo del juego hipercasual “Monster Runner”, del prototipo a la versión final.',
-        'Implementé multijugador en tiempo real con Photon Fusion en “Dragoids Arena” y “Dashmellow 3D”.',
-        'Optimicé builds de Android para una amplia gama de dispositivos e integré monetización y analítica (Unity Ads, AdMob, Unity Analytics).',
+        'Implementé multijugador en tiempo real con Photon Fusion 1 y 2 en “Dragoids Arena” y “Dashmellow 3D”: sincronización de estado, compensación de latencia, predicción de movimiento y matchmaking.',
+        'Optimicé builds y rendimiento en Android/iOS, integré Unity Ads, AdMob, Unity Analytics y pipelines CI/CD, publicando en App Store y Google Play.',
         'Dirigí QA, entregando más de 10 mejoras importantes basadas en feedback de jugadores y datos.',
       ],
     },
@@ -185,10 +221,10 @@ export const experience: Job[] = [
     },
   },
   {
-    title: { en: 'Unity Game Programmer', es: 'Programador Unity' },
+    title: { en: 'Unity Development Intern', es: 'Practicante de Desarrollo Unity' },
     company: 'BMP-Infotech Group',
     logo: coBmp,
-    date: { en: 'Aug 2023 — Oct 2023', es: 'Ago 2023 — Oct 2023' },
+    date: { en: 'Jul 2023 — Oct 2023', es: 'Jul 2023 — Oct 2023' },
     points: {
       en: [
         'Designed and built the main character of an Android shooter around a finite state machine: movement, aiming, reloading, weapon switching and shooting.',
@@ -284,13 +320,42 @@ export const experience: Job[] = [
   },
 ]
 
-export type Project = { name: string; image: string; description: L; tags: string[]; github?: string; itch?: string }
+/** `image` is optional: without one, a styled title card is shown. */
+export type Project = {
+  name: string
+  image?: string
+  description: L
+  tags: string[]
+  github?: string
+  itch?: string
+  appStore?: string
+  googlePlay?: string
+}
 
 /*
- * TODO(mauricio): add your newer shipped games (Monster Runner, Dragoids Arena, Dashmellow 3D, ...)
- * at the top, and replace the screenshots with larger captures (800px wide or more, .webp).
+ * TODO(mauricio): Monster Runner, Dragoids Arena and Dashmellow 3D — add them once you have, per game,
+ * a one-line description, a store link and a screenshot (.webp, 800px wide or more).
  */
 export const projects: Project[] = [
+  {
+    name: 'Vortex Athena',
+    // TODO(mauricio): add a screenshot or arcade-table photo (.webp, 800px+), import it above and set `image`.
+    description: {
+      en: 'Local multiplayer game built in Unity by a 7-person team, launched on the App Store and Google Play in Oct 2025 and played by 1,000+ people on a custom arcade table at SOFA 2025.',
+      es: 'Juego multijugador local hecho en Unity por un equipo de 7 personas, lanzado en App Store y Google Play en oct 2025 y jugado por más de 1.000 personas en una mesa arcade propia en SOFA 2025.',
+    },
+    tags: ['Unity', 'C#', 'Local multiplayer', 'iOS / Android'],
+    // TODO(mauricio): add `appStore: 'https://…'` and `googlePlay: 'https://…'`.
+  },
+  {
+    name: 'Galactic Realms: Quest for the Forgotten',
+    // TODO(mauricio): add a client-approved screenshot (.webp, 800px+), import it above and set `image`.
+    description: {
+      en: 'Multiplayer PC title for a U.S. client: I led delivery with a 13-person team and built the client-server layer with Unity Netcode, Unity Cloud and Steamworks lobbies.',
+      es: 'Título multijugador para PC de un cliente en EE. UU.: lideré la entrega con un equipo de 13 personas y construí la capa cliente-servidor con Unity Netcode, Unity Cloud y lobbies de Steamworks.',
+    },
+    tags: ['Unity', 'Netcode', 'Steamworks', 'Scrum'],
+  },
   {
     name: 'The Last Crusade',
     image: imgLastCrusade,
@@ -373,7 +438,7 @@ export const testimonials: { quote: L; name: string; role: string; image: string
 /** Interface strings. */
 export const ui = {
   /** Browser tab title. */
-  pageTitle: { en: 'Mauricio Castro · Game Programmer', es: 'Mauricio Castro · Programador de Videojuegos' },
+  pageTitle: { en: 'Mauricio Castro · Technical PM & Unity Developer', es: 'Mauricio Castro · Technical PM y Desarrollador Unity' },
   nav: {
     about: { en: 'About', es: 'Sobre mí' },
     work: { en: 'Work', es: 'Proyectos' },
@@ -403,9 +468,11 @@ export const ui = {
   skills: { en: 'Toolbox', es: 'Herramientas' },
   work: {
     eyebrow: { en: 'Selected work', es: 'Proyectos destacados' },
-    title: { en: 'Games I have helped ship.', es: 'Juegos que he ayudado a lanzar.' },
+    title: { en: 'Games and products I have helped ship.', es: 'Juegos y productos que he ayudado a lanzar.' },
     play: { en: 'Play on itch.io', es: 'Jugar en itch.io' },
     code: { en: 'Source code', es: 'Código fuente' },
+    appStore: { en: 'App Store', es: 'App Store' },
+    googlePlay: { en: 'Google Play', es: 'Google Play' },
   },
   experience: { eyebrow: { en: 'Experience', es: 'Experiencia' }, title: { en: 'Where I have worked.', es: 'Dónde he trabajado.' } },
   testimonials: { eyebrow: { en: 'Testimonials', es: 'Testimonios' }, title: { en: 'What teammates say.', es: 'Lo que dicen mis compañeros.' } },
@@ -413,8 +480,8 @@ export const ui = {
     eyebrow: { en: 'Contact', es: 'Contacto' },
     title: { en: 'Let’s build something.', es: 'Construyamos algo.' },
     text: {
-      en: 'Open to game programming roles and collaborations. Send me a message and I will get back to you.',
-      es: 'Abierto a roles de programación de videojuegos y colaboraciones. Escríbeme y te responderé pronto.',
+      en: 'Open to Technical Project Manager, Software Engineer (C#) and Unity Developer roles in Bogotá, Medellín or remote. Send me a message and I will get back to you.',
+      es: 'Abierto a roles de Technical Project Manager, Software Engineer (C#) y Desarrollador Unity en Bogotá, Medellín o remoto. Escríbeme y te responderé pronto.',
     },
     name: { en: 'Name', es: 'Nombre' },
     email: { en: 'Email', es: 'Correo' },
